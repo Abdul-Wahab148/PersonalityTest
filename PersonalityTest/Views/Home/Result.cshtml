@@ -1,0 +1,116 @@
+﻿@model PersonalityTest.Models.PersonalityResult
+
+@{
+    ViewBag.Title = "Your Personality Result";
+}
+
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+    }
+    .result-container {
+        max-width: 650px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+    .result-card {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        text-align: center;
+    }
+    .personality-type {
+        font-size: 2em;
+        font-weight: bold;
+        margin: 15px 0;
+        color: @Model.Color;
+    }
+    .description {
+        font-size: 1.1em;
+        color: #555;
+        line-height: 1.6;
+        margin: 20px 0;
+        padding: 15px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        border-left: 4px solid @Model.Color;
+    }
+    .traits-grid {
+        display: flex;
+        gap: 15px;
+        margin: 20px 0;
+    }
+    .trait-box {
+        flex: 1;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: left;
+    }
+    .strengths {
+        background: #d5f5e3;
+        border: 1px solid #27ae60;
+    }
+    .weaknesses {
+        background: #fadbd8;
+        border: 1px solid #e74c3c;
+    }
+    .trait-box h4 { margin: 0 0 8px; font-size: 0.9em; }
+    .trait-box p { margin: 0; font-size: 0.9em; color: #555; }
+    .btn-retake {
+        display: inline-block;
+        background: @Model.Color;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-top: 20px;
+        transition: opacity 0.3s;
+    }
+    .btn-retake:hover { opacity: 0.85; color: white; }
+    .share-text {
+        color: #999;
+        font-size: 0.85em;
+        margin-top: 15px;
+    }
+</style>
+
+<div class="result-container">
+    <div class="result-card">
+        <div style="font-size: 3em;">🧠</div>
+        <h2 style="color: #2c3e50; margin: 10px 0;">
+            Your Personality Type
+        </h2>
+
+        <div class="personality-type">
+            @Model.PersonalityType
+        </div>
+
+        <div class="description">
+            @Model.Description
+        </div>
+
+        <div class="traits-grid">
+            <div class="trait-box strengths">
+                <h4>✅ Strengths</h4>
+                <p>@Model.Strengths</p>
+            </div>
+            <div class="trait-box weaknesses">
+                <h4>⚠️ Weaknesses</h4>
+                <p>@Model.Weaknesses</p>
+            </div>
+        </div>
+
+        <a href="@Url.Action("Index", "Home")"
+           class="btn-retake">
+            🔄 Take Test Again
+        </a>
+
+        <p class="share-text">
+            Share your result with friends!
+        </p>
+    </div>
+</div>

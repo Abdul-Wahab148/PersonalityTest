@@ -1,0 +1,25 @@
+﻿@{
+    ViewBag.Title = "About";
+}
+
+<div style="max-width:600px; margin:40px auto; padding:20px;
+            background:white; border-radius:15px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);">
+    <h2>🧠 About This Personality Test</h2>
+    <p>
+        This personality test uses visual psychology to determine
+        your personality type based on which image catches your
+        eye first.
+    </p>
+    <h4>How It Works:</h4>
+    <ul>
+        <li>You are shown 4 different images</li>
+        <li>Click the first one that grabs your attention</li>
+        <li>Our system analyzes your visual preference</li>
+        <li>You get your personality result instantly!</li>
+    </ul>
+    <p>
+        <a href="@Url.Action("Index")"
+           class="btn btn-primary">Take the Test!</a>
+    </p>
+</div>

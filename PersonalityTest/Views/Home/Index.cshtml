@@ -1,0 +1,140 @@
+﻿@{
+    ViewBag.Title = "Personality Test";
+}
+
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .hero {
+        text-align: center;
+        color: white;
+        padding: 40px 20px 20px;
+    }
+
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+    .instruction {
+        text-align: center;
+        color: white;
+        font-size: 1.1em;
+        margin: 20px 0;
+        font-style: italic;
+    }
+
+    .images-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px 40px 50px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .image-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        width: 180px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+        text-decoration: none;
+    }
+
+        .image-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .image-card .card-label {
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 0.95em;
+        }
+
+    .badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.2);
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        margin: 5px;
+    }
+</style>
+
+<div class="hero">
+    <h1>🧠 Personality Test</h1>
+    <p>Discover your personality type based on what you see first!</p>
+    <div>
+        <span class="badge">✨ Quick & Fun</span>
+        <span class="badge">🎯 Accurate</span>
+        <span class="badge">🔒 Private</span>
+    </div>
+</div>
+
+<p class="instruction">
+    👇 Click on the <strong>FIRST image</strong> that catches your eye!
+</p>
+
+<div class="images-grid">
+
+    @* Image 1 *@
+    <a href="@Url.Action("Result", "Home", new { imageNumber = 1 })"
+       class="image-card">
+        <img src="~/Content/images/image1.jpg"
+             alt="Image 1"
+             onerror="this.src='https://via.placeholder.com/180x150/e74c3c/white?text=Image+1'" />
+        <div class="card-label">🦁 Image One</div>
+    </a>
+
+    @* Image 2 *@
+    <a href="@Url.Action("Result", "Home", new { imageNumber = 2 })"
+       class="image-card">
+        <img src="~/Content/images/image2.jpg"
+             alt="Image 2"
+             onerror="this.src='https://via.placeholder.com/180x150/9b59b6/white?text=Image+2'" />
+        <div class="card-label">🎨 Image Two</div>
+    </a>
+
+    @* Image 3 *@
+    <a href="@Url.Action("Result", "Home", new { imageNumber = 3 })"
+       class="image-card">
+        <img src="~/Content/images/image3.jpg"
+             alt="Image 3"
+             onerror="this.src='https://via.placeholder.com/180x150/27ae60/white?text=Image+3'" />
+        <div class="card-label">🤝 Image Three</div>
+    </a>
+
+    @* Image 4 *@
+    <a href="@Url.Action("Result", "Home", new { imageNumber = 4 })"
+       class="image-card">
+        <img src="~/Content/images/image4.jpg"
+             alt="Image 4"
+             onerror="this.src='https://via.placeholder.com/180x150/2980b9/white?text=Image+4'" />
+        <div class="card-label">🔬 Image Four</div>
+    </a>
+
+</div>
