@@ -88,7 +88,37 @@ namespace PersonalityTest.Controllers
                             "Perfectionist",
                         Color = "#2980b9"
                     };
+                case 5:
+                    return new PersonalityResult
+                    {
+                        ImageNumber = 5,
+                        PersonalityType = "🌊 The Adventurer",
+                        Description = "You are a free spirit who loves " +
+                            "adventure and new experiences! " +
+                            "You live in the moment and inspire " +
+                            "others with your energy.",
+                        Strengths = "Spontaneous, Energetic, " +
+                            "Optimistic, Fearless",
+                        Weaknesses = "Impulsive, Unreliable, " +
+                            "Avoids routine",
+                        Color = "#16a085"
+                    };
 
+                case 6:
+                    return new PersonalityResult
+                    {
+                        ImageNumber = 6,
+                        PersonalityType = "📚 The Scholar",
+                        Description = "You are a lifelong learner " +
+                            "who loves knowledge! You are " +
+                            "always reading, researching, and " +
+                            "expanding your mind.",
+                        Strengths = "Knowledgeable, Wise, Patient, " +
+                            "Thoughtful",
+                        Weaknesses = "Overthinks, Can be a loner, " +
+                            "Slow to act",
+                        Color = "#d35400"
+                    };
                 default:
                     return new PersonalityResult
                     {

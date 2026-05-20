@@ -148,6 +148,8 @@
     <Content Include="Content\images\image2.jpg" />
     <Content Include="Content\images\image3.jpg" />
     <Content Include="Content\images\image4.jpg" />
+    <Content Include="Content\images\image5.jpg" />
+    <Content Include="Content\images\image6.jpg" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
